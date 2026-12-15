@@ -2864,3 +2864,6 @@ footer strong {
     animation:none!important
   }
 }
+
+.brand-name{font-family:'Noto Sans Devanagari',sans-serif;font-size:18px;letter-spacing:0;line-height:1.2}
+@media(max-width:680px){.brand-name{font-size:13px;letter-spacing:0}}

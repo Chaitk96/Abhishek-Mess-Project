@@ -102,7 +102,7 @@ document.getElementById('reservation').addEventListener('submit',
 function(e) {
   e.preventDefault();
   const f = new FormData(e.currentTarget);
-  const msg = ['Seat request — Abhishek Mess, Jaysingpur',
+  const msg = ['Seat request — पदबाहु जैन भोजनालय, Jaysingpur',
   'Name: ' + f.get('name'),
   'Mobile: ' + f.get('phone'),
   'Date: ' + f.get('date'),
