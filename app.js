@@ -255,8 +255,8 @@ document.querySelectorAll('#reviews .review-lane').forEach(lane => {
   }
   ,
   {
-    src:'https://kadamslunchbox.com/wp-content/uploads/2026/03/Homemade-Veg-Thali-Service-Pune.webp',
-    alt:'Mini thali with chapati, sabji and raita',
+    src:'https://kadamslunchbox.com/wp-content/uploads/2026/05/Home-delivery-tiffin-service-in-pune-2.webp',
+    alt:'Full Maharashtrian thali in a steel meal tray',
     kicker: {
       en:'A little and lovely',
       mr:'छोटंसं आणि चविष्ट'
@@ -283,8 +283,8 @@ document.querySelectorAll('#reviews .review-lane').forEach(lane => {
   }
   ,
   {
-    src:'https://kadamslunchbox.com/wp-content/uploads/2026/05/Home-delivery-tiffin-service-in-pune-4.webp',
-    alt:'Khichdi bowl served with sides',
+    src:'https://kadamslunchbox.com/wp-content/uploads/2026/05/Home-delivery-tiffin-service-in-pune-3.webp',
+    alt:'Rice khichdi bowl served with kadhi, papad and pickle',
     kicker: {
       en:'Comfort in every spoon',
       mr:'प्रत्येक घासात समाधान'

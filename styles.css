@@ -2867,3 +2867,21 @@ footer strong {
 
 .brand-name{font-family:'Noto Sans Devanagari',sans-serif;font-size:18px;letter-spacing:0;line-height:1.2}
 @media(max-width:680px){.brand-name{font-size:13px;letter-spacing:0}}
+
+/* Devanagari hero headline: keep matras and lower strokes fully visible */
+.hero h1 {
+  line-height: 1.32;
+  overflow: visible;
+}
+
+.hero h1 em {
+  padding-top: .16em;
+  padding-bottom: .2em;
+  clip-path: inset(-.22em 100% -.22em 0);
+}
+
+@keyframes typeReveal {
+  to {
+    clip-path: inset(-.22em -3% -.22em 0);
+  }
+}
