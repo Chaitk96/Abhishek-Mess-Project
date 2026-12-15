@@ -255,8 +255,8 @@ document.querySelectorAll('#reviews .review-lane').forEach(lane => {
   }
   ,
   {
-    src:'https://kadamslunchbox.com/wp-content/uploads/2026/05/Home-delivery-tiffin-service-in-pune-2.webp',
-    alt:'Full Maharashtrian thali in a steel meal tray',
+    src:'https://kadamslunchbox.com/wp-content/uploads/2026/05/Home-delivery-tiffin-service-in-pune-6.webp',
+    alt:'Mini thali with chapati, sabji and raita',
     kicker: {
       en:'A little and lovely',
       mr:'छोटंसं आणि चविष्ट'
